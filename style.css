@@ -1,0 +1,32 @@
+body{
+    background-image: url(image/neko.jpg);
+}
+h1{
+    color: blue;
+    text-align: center;
+    text-decoration: overline;
+    text-transform: uppercase;
+}
+p{
+    text-align: center;
+    font-size: 100px;
+}
+#text{
+    color: blueviolet;
+    border-style: dashed;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+#hora{
+    color: brown;
+    border-style: double;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.text1{
+    color: rgb(7, 8, 10);
+}
